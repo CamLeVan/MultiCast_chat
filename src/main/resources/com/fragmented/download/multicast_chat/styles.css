@@ -1,0 +1,175 @@
+/* General Styles */
+.root {
+    -fx-background-color: #F4F6F8;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Header */
+.header {
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 2);
+}
+
+.header-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2C3E50;
+    -fx-padding: 0 0 10px 0;
+}
+
+.username-bar {
+    -fx-padding: 5px 0 0 0;
+}
+
+.username-bar Label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #555;
+}
+
+/* Chat Message List */
+.chat-list-view {
+    -fx-background-color: transparent;
+    -fx-padding: 10px;
+}
+
+.chat-list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 5px 0;
+    -fx-cell-size: 1; /* Fit to content */
+}
+
+/* Individual Message Bubbles */
+.message-bubble {
+    -fx-padding: 8px 14px;
+    -fx-border-radius: 18px;
+    -fx-background-radius: 18px;
+    max-width: 400px; /* Max width for bubbles */
+}
+
+.message-bubble .sender {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 0 0 2px 0;
+}
+
+.message-bubble .text {
+    -fx-font-size: 15px;
+    -fx-fill: white;
+    -fx-wrapping-width: 370px; /* Allow text to wrap */
+}
+
+.message-bubble .timestamp {
+    -fx-font-size: 10px;
+    -fx-fill: #E0E0E0;
+    -fx-padding: 4px 0 0 0;
+}
+
+/* User's own messages */
+.message-bubble.self {
+    -fx-background-color: #3498DB; /* Blue for user */
+}
+.message-bubble.self .sender,
+.message-bubble.self .timestamp {
+    -fx-fill: #EAF5FC;
+}
+.message-bubble.self .text {
+    -fx-fill: white;
+}
+
+
+/* Other users' messages */
+.message-bubble.other {
+    -fx-background-color: #E5E9EC; /* Light Gray for others */
+}
+.message-bubble.other .sender {
+    -fx-fill: #2980B9;
+}
+.message-bubble.other .text {
+    -fx-fill: #2C3E50; /* Dark text on light background */
+}
+.message-bubble.other .timestamp {
+    -fx-fill: #7F8C8D;
+}
+
+/* System messages (e.g., user join/leave) */
+.message-bubble.system {
+    -fx-background-color: #BDC3C7;
+}
+.message-bubble.system .text {
+    -fx-fill: #FFFFFF;
+    -fx-font-style: italic;
+}
+.message-bubble.system .sender,
+.message-bubble.system .timestamp {
+    -fx-font-size: 0; /* Hide sender and timestamp for system messages */
+}
+
+
+/* User List on the side */
+#userListView {
+    -fx-background-color: transparent;
+}
+
+#userListView .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #2C3E50;
+    -fx-font-size: 14px;
+    -fx-padding: 5px 10px;
+}
+
+
+/* Input Bar at the bottom */
+.input-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-padding: 10px 15px;
+    -fx-border-color: #E0E0E0 transparent transparent transparent;
+    -fx-border-width: 1px;
+}
+
+.text-field {
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #AAB;
+    -fx-background-color: #ECF0F1;
+    -fx-border-width: 0;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-padding: 10px 15px;
+}
+
+.text-field:focused {
+    -fx-background-color: #E5E9EC;
+}
+
+/* Send Button */
+#sendButton {
+    -fx-background-color: #3498DB;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 219, 0.4), 5, 0, 0, 2);
+}
+
+#sendButton:hover {
+    -fx-background-color: #2980B9;
+}
+
+/* Icon Buttons in input bar and header */
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-font-size: 22px; /* Make unicode icons larger */
+    -fx-padding: 5px;
+    -fx-cursor: hand;
+    -fx-text-fill: #7F8C8D;
+}
+
+.icon-button:hover {
+    -fx-text-fill: #3498DB;
+    -fx-background-color: #ECF0F1;
+    -fx-background-radius: 50%; /* Circular hover effect */
+}
